@@ -1,0 +1,20 @@
+# Keil build output (objects, .axf, .hex, .map, listings)
+MDK-ARM/*/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.lnp
+*.build_log.htm
+*.htm
+
+# Keil per-user files
+*.uvguix.*
+JLinkLog.txt
+
+# Editor
+.vscode/
